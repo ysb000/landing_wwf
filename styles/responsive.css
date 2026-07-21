@@ -1,0 +1,77 @@
+/* 반응형 미디어쿼리 규칙 */
+/* @media screen and (minmax규칙) {실행선택자와 값} */
+/* index.css 모바일 기본상태 */
+/* 모바일로 시작했기 때문에 responsive.css에선 점점 큰값을 설계하는 순서로 진행한다. */
+/* 미디어쿼리 규칙 내에서 작성하는 선택자는 해당 규칙이상일때 달라지는 디자인값만 작성한다.  */
+/* 기존(이전 규칙)과 동일한 디자인 모습은 작성하지 않으면 자동으로 유지된다. */
+@media screen and (min-width:760px){
+    #wrap {
+        min-height:1080px;
+    }
+    #wrap .intro {}
+    #wrap .intro::after {}
+    #wrap .intro .container {height:702px;}
+    #wrap .intro .container .logo {
+        width:var(--icon-xl);
+        left:60px; top:75px;
+    }
+    #wrap .intro .container .logo img {}
+    #wrap .intro .container .title {
+        font-size:var(--t-font-size-lg);
+        margin-bottom:40px;
+    }
+    #wrap .intro .container .btn_g {
+        gap:0; 
+        position:static; 
+        /* absolute 해제 목적의 변경값 -> relative : 포지션 기능을 살리고 싶을때, z-index, left, top 등 옵션 사용 필요  */
+        /* absolute 해제 목적의 변경값 -> static */
+        bottom:0; 
+    }
+    #wrap .intro .container .btn_g * {
+        padding:0px;
+        font-size:var(--t-font-size-sm);
+    }
+    #wrap .intro .container .btn_g *::after {
+        width:var(--icon-sm); height:20px;
+    }
+    #wrap .intro .container .btn_g .sponser_btn {
+        padding:12px 20px;
+    }
+    #wrap .intro .container .btn_g .sponser_qna_btn {
+        padding:10px 20px;
+        position:absolute; right:60px; bottom:60px;
+    }
+} /* e:min760 */
+/* ------------------------------------태블릿->데스크탑 */
+@media screen and (min-width:1120px) {
+    #wrap {}
+    #wrap .intro {}
+    #wrap .intro::after {}
+    #wrap .intro .container {
+        max-width:1120px; height:906px;
+        margin:var(--spacing-auto);
+    }
+    #wrap .intro .container .logo {
+        width:var(--icon-xl);
+        left:0; top:75px;
+    }
+    #wrap .intro .container .logo img {}
+    #wrap .intro .container .title {
+        font-size:var(--d-font-size-lg);
+        margin-bottom:40px;
+    }
+    #wrap .intro .container .btn_g {}
+    #wrap .intro .container .btn_g * {
+        font-size:var(--d-font-size-sm);
+    }
+    #wrap .intro .container .btn_g *::after {
+        width:var(--icon-md); height:20px;
+    }
+    #wrap .intro .container .btn_g .sponser_btn {
+        padding:14px 22px;
+    }
+    #wrap .intro .container .btn_g .sponser_qna_btn {
+        padding:12px 20px;
+        position:absolute; right:0; bottom:60px;
+    }
+} /* e:min1120 */

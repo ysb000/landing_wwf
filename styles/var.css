@@ -5,10 +5,19 @@
     --color-dark:#111;
     --color-light:#fff;
     --color-gray:#ddd;
-    --color-gradient-dark:linear-gradient(90deg, rgba(0,0,0,0), rgba(0,0,0,1));
+    --color-gradient-dark:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,1));
 
     /* 글자크기 */
-
+    --m-font-size-base:1rem;/* 내용 */
+    --m-font-size-sm:0.875rem;/* 버튼 */
+    --m-font-size-lg:1.625rem;/* 제목 */
+    --m-font-weight-md:500; /* 두께 */
+    --t-font-size-base:1.125rem;/* 내용 18px */
+    --t-font-size-sm:1rem;/* 버튼 16px*/
+    --t-font-size-lg:2.25rem;/* 제목 36px */ 
+    --d-font-size-base:1.25rem;/* 내용 20px */
+    --d-font-size-sm:1.125rem;/* 버튼 18px */
+    --d-font-size-lg:2.875rem;/* 제목 46px */
     /* 크기, 여백 */
     /* 모바일 */
     --spacing-m-l-r:15px;
