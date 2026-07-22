@@ -26,6 +26,51 @@
                 </div>
             </div>
         </section><!-- e:intro -->
+        <section class="quiz"><!-- 배경 -->
+            <!-- 정답보기버튼 클릭 시 실행되는 오답박스 -->
+            <div class="answer_popup_bg flex-col-center"><!-- 전체 body를 덮는 어두운 배경 -->
+                <div class="answer_box flex-col-center"><!-- 실제 오답박스 부모영역 -->
+                    <button type="button" id="answer_close_btn"><img src="./images/close.svg" alt="오답박스 닫기"></button>
+                    <h2>오답입니다!</h2>
+                    <p>해마다 북극빙하 면적이 감소하고 있습니다.<br>북극곰을 지키는 후원을 부탁드립니다.</p>
+                </div>
+            </div>
+            <!-- 퀴즈 컨테이너 시작 위치 -->
+            <div class="container"><!-- M,T-채우기, d- 고정 가운데 -->
+                <!-- 2-1. 퀴즈 -->
+                <form action="#" method="get" id="quiz_frm">
+                    <h2>Quiz</h2>
+                    <h3>20년 사이 북극 빙하 면적은 몇 % 감소했을까요?</h3>
+                    <ul class="quiz_list">
+                        <li>
+                            <input type="radio" name="quiz_g" id="answer1" value="answer1">
+                            <label for="answer1">30%</label>
+                        </li>
+                        <li>
+                            <input type="radio" name="quiz_g" id="answer2" value="answer2">
+                            <label for="answer2">40%</label>
+                        </li>
+                        <li>
+                            <input type="radio" name="quiz_g" id="answer3" value="answer3">
+                            <label for="answer3">50%</label>
+                        </li>
+                        <li>
+                            <input type="radio" name="quiz_g" id="answer4" value="answer4">
+                            <label for="answer4">60%</label>
+                        </li>
+                    </ul>
+                    <p><button type="button" id="chk_answer_btn">정답 확인 하기</button></p>
+                </form><!-- e: 2-1. quiz_frm -->
+                <!-- 2-2. 현황 -->
+                <div class="quiz_status">
+                    <div class="situation">
+                        <h3>퀴즈참여현황</h3>
+                        <p><em>38387</em>명 참여</p>
+                    </div>
+                    <p class="update">*퀴즈참여현황은 매주 업데이트됩니다</p>
+                </div><!-- e:2-2. quiz_status -->
+            </div><!-- e:container -->
+        </section><!-- e:2. quiz -->
     </div>
 </body>
 </html>

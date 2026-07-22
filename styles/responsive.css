@@ -5,6 +5,7 @@
 /* 미디어쿼리 규칙 내에서 작성하는 선택자는 해당 규칙이상일때 달라지는 디자인값만 작성한다.  */
 /* 기존(이전 규칙)과 동일한 디자인 모습은 작성하지 않으면 자동으로 유지된다. */
 @media screen and (min-width:760px){
+    /* -------------------------------------------------------1행 */
     #wrap {
         min-height:1080px;
     }
@@ -41,14 +42,49 @@
         padding:10px 20px;
         position:absolute; right:60px; bottom:60px;
     }
+    /* ----------------------------------------------2행 퀴즈-태블릿 시작 */
+    #wrap .quiz {padding:80px 60px;}
+    #wrap .quiz .container {
+        display:flex;
+        flex-flow:row nowrap;
+        justify-content:space-between;
+        align-items:center;
+        gap:100px;
+    }
+    /* -----------------------------------------------------------------2-1.퀴즈 */
+    #wrap .quiz .container #quiz_frm {width:50%} 
+    #wrap .quiz .container #quiz_frm > * {margin-bottom:30px;}
+    #wrap .quiz .container #quiz_frm * {} 
+    #wrap .quiz .container #quiz_frm h2 {font-size:var(--t-font-size-lg);} 
+    #wrap .quiz .container #quiz_frm h3 {font-size:var(--t-font-size-base);} 
+    #wrap .quiz .container #quiz_frm .quiz_list {} 
+    #wrap .quiz .container #quiz_frm .quiz_list li {} 
+    #wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g] {}
+    #wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g]:checked + label {}
+    #wrap .quiz .container #quiz_frm .quiz_list li label {font-size: var(--t-font-size-base);} 
+    #wrap .quiz .container #quiz_frm .quiz_list p {} 
+    #wrap .quiz .container #quiz_frm #chk_answer_btn {font-size:var(--t-font-size-sm);} 
+    /* --------------------------------------------------------------2-2.현황 */
+    #wrap .quiz .container .quiz_status {width:50%}
+    #wrap .quiz .container .quiz_status .situation {}
+    #wrap .quiz .container .quiz_status .situation h3 {
+        font-size:var(--t-font-size-base);
+    }
+    #wrap .quiz .container .quiz_status .situation p {
+        font-size:var(--t-font-size-lg);
+    }
+    #wrap .quiz .container .quiz_status .situation p em {}
+    #wrap .quiz .container .quiz_status .update {font-size:var(--t-font-size-sm);}
+    /* -------------------------------------------------------------------2행 종료 */
 } /* e:min760 */
 /* ------------------------------------태블릿->데스크탑 */
 @media screen and (min-width:1120px) {
+    /* ---------------------------------------------------------------1행 시작 */
     #wrap {}
     #wrap .intro {}
     #wrap .intro::after {}
     #wrap .intro .container {
-        max-width:1120px; height:906px;
+        max-width:var(--width-d-l-r); height:906px;
         margin:var(--spacing-auto);
     }
     #wrap .intro .container .logo {
@@ -74,4 +110,37 @@
         padding:12px 20px;
         position:absolute; right:0; bottom:60px;
     }
-} /* e:min1120 */
+    /* ----------------------------------------------2행 퀴즈-데스크탑 시작 */
+    #wrap .quiz {padding:100px 0;}
+    #wrap .quiz .container {
+        width:var(--width-d-l-r);
+        margin:var(--spacing-auto);
+    }
+    /* ------------------------------------------------------2-1.퀴즈 */
+    #wrap .quiz .container #quiz_frm {} 
+    #wrap .quiz .container #quiz_frm > * {}
+    #wrap .quiz .container #quiz_frm * {} 
+    #wrap .quiz .container #quiz_frm h2 {font-size:var(--d-font-size-lg);} 
+    #wrap .quiz .container #quiz_frm h3 {font-size:var(--d-font-size-base);} 
+    #wrap .quiz .container #quiz_frm .quiz_list {} 
+    #wrap .quiz .container #quiz_frm .quiz_list li {} 
+    #wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g] {}
+    /* input 체크 상태에 따른 이미지 변경 */
+    #wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g]:checked + label {}
+    #wrap .quiz .container #quiz_frm .quiz_list li label {font-size:var(--d-font-size-base);} 
+    #wrap .quiz .container #quiz_frm .quiz_list p {} 
+    #wrap .quiz .container #quiz_frm #chk_answer_btn {font-size:var(--d-font-size-sm);} 
+    /* --------------------------------------------------2-2.현황 */
+    #wrap .quiz .container .quiz_status {}
+    #wrap .quiz .container .quiz_status .situation {}
+    #wrap .quiz .container .quiz_status .situation h3 {
+        font-size:var(--d-font-size-base);
+    }
+    #wrap .quiz .container .quiz_status .situation p {
+        font-size:var(--d-font-size-lg);
+    }
+    #wrap .quiz .container .quiz_status .situation p em {}
+    #wrap .quiz .container .quiz_status .update {font-size:var(--d-font-size-sm);}
+    /* ----------------------------------------------------2행 종료 */
+} 
+/* e:min1120 */

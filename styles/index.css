@@ -6,7 +6,7 @@
     /* 2. 화면 너비가 너무 작아지면 레이아웃이 깨지므로 최소 여기까지만 작아져야한다는 뜻으로 모바일 최소 너비 체크라고 css 최소너비 설정하기 */
     margin:var(--spacing-auto);
     min-height:956px;
-    background-color:bisque;
+    background-color:aquamarine;    
 }
 /* -----------------------------1행 제목+후원 */
 #wrap .intro {
@@ -60,3 +60,95 @@
 }
 #wrap .intro .container .btn_g .sponser_btn {}
 #wrap .intro .container .btn_g .sponser_qna_btn {}
+/* ----------------------------------2행 퀴즈 */
+#wrap .quiz {
+    background-image: url(../images/quiz_bg.png);
+    background-size:cover;
+    background-position:center top;
+    padding:50px 15px;
+}
+#wrap .quiz .container {}
+/* ----------------------------------2행 2-1.퀴즈 */
+#wrap .quiz .container #quiz_frm {margin-bottom:50px;} 
+#wrap .quiz .container #quiz_frm > * {margin-bottom:20px;}
+#wrap .quiz .container #quiz_frm > *:nth-child(4) {margin-bottom:0;}
+#wrap .quiz .container #quiz_frm * {color:var(--color-light);} 
+#wrap .quiz .container #quiz_frm h2 {font-size:var(--m-font-size-md);} 
+#wrap .quiz .container #quiz_frm h3 {font-size:var(--m-font-size-base);} 
+#wrap .quiz .container #quiz_frm .quiz_list {} 
+#wrap .quiz .container #quiz_frm .quiz_list li {margin-bottom:8px;} 
+#wrap .quiz .container #quiz_frm .quiz_list li:nth-child(4) {margin-bottom:0px;} 
+#wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g] {display:none;}
+/* input 체크 상태에 따른 이미지 변경 */
+#wrap .quiz .container #quiz_frm .quiz_list li input[name=quiz_g]:checked + label {
+    background-image:url(../images/on.svg);
+}
+#wrap .quiz .container #quiz_frm .quiz_list li label {
+    background-image:url(../images/off.svg);
+    background-repeat:no-repeat;
+    padding-left:28px;
+    line-height:1.3; display: block;
+    font-size: var(--m-font-size-base);
+} 
+#wrap .quiz .container #quiz_frm .quiz_list p {} 
+#wrap .quiz .container #quiz_frm #chk_answer_btn {
+    background-color:var(--color-dark);
+    width:100%;
+    padding:14px 0;
+    border-radius:30px;
+    font-size:var(--m-font-size-sm);
+} 
+/* ----------------------------------2행 2-2.현황 */
+#wrap .quiz .container .quiz_status {}
+#wrap .quiz .container .quiz_status .situation {
+    border:3px solid var(--color-frimary); 
+    background-color:var(--color-light);
+    overflow:hidden;
+    text-align: center;
+    border-radius:30px;
+    margin-bottom:10px;
+}
+#wrap .quiz .container .quiz_status .situation h3 {
+    background-color:var(--color-frimary);
+    font-size:var(--m-font-size-base);
+    color:var(--color-light);
+    padding:14px 0;
+}
+#wrap .quiz .container .quiz_status .situation p {
+    color:var(--color-dark);
+    font-size:var(--m-font-size-md);
+    font-weight:var(--m-font-weight-md);
+    padding:50px 0;
+}
+#wrap .quiz .container .quiz_status .situation p em {color:var(--color-frimary);}
+#wrap .quiz .container .quiz_status .update {
+    font-size:var(--m-font-size-sm);
+    text-align:right;
+    color:var(--color-light);
+}
+/* ===========================================2행 퀴즈 오답박스 */
+#wrap .quiz .answer_popup_bg {
+    background-color:rgba(0,0,0,0.5);
+    width:100%; height:100%;
+    position:fixed; top:0; left:0; z-index:999;
+}
+#wrap .quiz .answer_popup_bg .answer_box {
+    width:280px; height:150px;
+    background-color:var(--color-light);
+    gap:6px;
+    position:relative;
+}
+#wrap .quiz .answer_popup_bg .answer_box #answer_close_btn {
+    position:absolute; right:15px; top:15px;
+}
+#wrap .quiz .answer_popup_bg .answer_box #answer_close_btn img {}
+#wrap .quiz .answer_popup_bg .answer_box h2 {
+    font-size: var(--t-font-size-base);
+    font-weight:var(--m-font-weight-md);
+}
+#wrap .quiz .answer_popup_bg .answer_box p {
+    font-size:var(--m-font-size-sm);
+    line-height:1.3;
+    text-align:center;
+}
+#wrap .quiz .answer_popup_bg .answer_box p br {}
