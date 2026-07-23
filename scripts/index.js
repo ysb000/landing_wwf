@@ -1,8 +1,8 @@
 //변수대상(오답박스 탑업, x버튼, 정답확인버튼)
-const popup_bg = document.querySelector('.answer_popup_bg');
+const answer_popup_bg = document.querySelector('.answer_popup_bg');
 const answer_close_btn = document.querySelector('#answer_close_btn');
-const chk_answer_btn = document.querySelector('#chk_answer_btn');
-console.log(popup_bg, answer_close_btn, chk_answer_btn);
+const quiz_btn = document.querySelector('#quiz_btn');
+console.log(answer_popup_bg, answer_close_btn, quiz_btn);
 
 //숨길 때 적용 css -> 선택자 {속성:값;}
 //숨길 때 적용 css -> 선택자 {display:none;}
@@ -10,19 +10,19 @@ console.log(popup_bg, answer_close_btn, chk_answer_btn);
 //숨길 때 적용 js -> 객체.style.display = none;
 
 //1. 초기상태-오답박스 팝업 숨기기
-popup_bg.style.display = 'none';
+answer_popup_bg.style.display = 'none';
 
 //2. 정답 확인하기 버튼 클릭 시 위 1번 대상 보이기
 //객체.함수
 //addEventListener 이벤트를 호출하는 함수
 //addEventListener('이벤트종류', 실행함수);
-chk_answer_btn.addEventListener('click', popupShow);
+quiz_btn.addEventListener('click', popupShow);
 function popupShow() {
-    popup_bg.style.display = 'flex';
+    answer_popup_bg.style.display = 'flex';
 }
 
 //3. x 버튼 클릭 시 위 1번 대상 숨기기
 answer_close_btn.addEventListener('click', popupHide);
 function popupHide() {
-    popup_bg.style.display = 'none';
+    answer_popup_bg.style.display = 'none';
 }
