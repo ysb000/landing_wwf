@@ -165,35 +165,33 @@
 #wrap .video_bg .container .sponser_btn {}
 /* -----------------------------------------------------4행 빙하면적 감소  */
 #wrap .decrease_area_bg {
-    background-image: url(../images/50_bg.png);
-    background-size:cover;
-    background-position:center top;
+    background:url(../images/50_bg.png);
+    background-size: cover;
+    background-position:center;
 }
 #wrap .decrease_area_bg .container {
     padding:50px 15px;
-}
-#wrap .decrease_area_bg .container * {
     color:var(--color-light);
-    margin-bottom:20px;
 }
+#wrap .decrease_area_bg .container * {margin-bottom:20px;}
+#wrap .decrease_area_bg .container *:nth-child(1) {margin-bottom:0;}
 #wrap .decrease_area_bg .container *:nth-child(3) {margin-bottom:0;}
 #wrap .decrease_area_bg .container h2 {
     font-size:var(--m-font-size-md);
-    line-height:1.3;
     display:flex; flex-flow:column wrap;
 }
-#wrap .decrease_area_bg .container h2 span {}
-#wrap .decrease_area_bg .container h2 span em::after {
-    content:''; display:block; width:98px; height:31px;
-    background-color:var(--color-light); position:absolute;
-    left:0; top:0; z-index:300;
-}
+#wrap .decrease_area_bg .container h2 span {line-height:1.3;}
 #wrap .decrease_area_bg .container h2 span em {
-    color:var(--color-dark); position:relative; z-index:400;
+    color:var(--color-dark); position: relative; z-index:1; 
 }
-#wrap .decrease_area_bg .container .content {
-    font-size:var(--m-font-size-sm);
-    line-height:1.4; 
+#wrap .decrease_area_bg .container h2 span em::after {
+    content:''; display:block; width:98px; height:30px;
+    background:var(--color-light); 
+    position:absolute; left:0; top:0; z-index:-1;
 }
-#wrap .decrease_area_bg .container .content_img {}
-#wrap .decrease_area_bg .container .content_img img {width:100%;}
+#wrap .decrease_area_bg .container h2 + p {
+    font-size:var(--m-font-size-base);
+    line-height: 1.4;
+}
+#wrap .decrease_area_bg .container p:nth-child(3) {}
+#wrap .decrease_area_bg .container p:nth-child(3) img {width:100%}
