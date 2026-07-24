@@ -173,9 +173,6 @@
     padding:50px 15px;
     color:var(--color-light);
 }
-/* #wrap .decrease_area_bg .container * {margin-bottom:20px;}
-#wrap .decrease_area_bg .container *:nth-child(1) {margin-bottom:0;}
-#wrap .decrease_area_bg .container *:nth-child(3) {margin-bottom:0;} */
 #wrap .decrease_area_bg .container h2 {
     font-size:var(--m-font-size-md);
     display:flex; flex-flow:column wrap;
